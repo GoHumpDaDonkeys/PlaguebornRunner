@@ -1,0 +1,17 @@
+PLAGUEBORN ROUTE SETUP
+
+Route: Kaineng Center -> Bukdek Byway -> Kaineng Center.
+Build: OwZjgwf84Q0k6MHQSfceIQ3lNQA
+Use the supplied Assassin runner skillbar and its slot order. Prepare heroes manually.
+
+Original route guidance from BubbleTea:
+- +20 energy staff; Blessed insignias; +4 Shadow Arts headpiece.
+- Superior Vigor and three Attunement runes.
+- Seven Warrior/Dervish/Paragon heroes without resurrection skills.
+
+Quests and world state can change the route/enemy composition. Original notes flag:
+Chasing Zenmai; Closer to the Stars; The Drunken Master; Eliminate the Am Fah;
+Eliminate the Jade Brotherhood; Finding the Oracle; Missing Daughter;
+The Afflicted Guard; Welcome to Cantha; Winds of Change progression.
+
+These are setup recommendations from the original route, not automated checks.
